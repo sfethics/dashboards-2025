@@ -19,27 +19,27 @@ candidate_pf:
   contest_name: Board of Supervisors D02
   contest_link: bos02
   funds: 242550.92
-  expenses: 216576.62
+  expenses: 216966.62
   ies: ''
 - committee_type: candidate
   contest_nid: '212794907'
   contest_name: Board of Education
   contest_link: usd
-  funds: 206348.16
-  expenses: 160829.98
+  funds: 210298.16
+  expenses: 171122.78
   ies: ''
 - committee_type: candidate
   contest_nid: '214443849'
   contest_name: Board of Supervisors D10
   contest_link: bos10
-  funds: 901444.7
+  funds: 918400.7
   expenses: 623113.53
   ies: ''
 - committee_type: candidate
   contest_nid: '214772786'
   contest_name: Board of Supervisors D08
   contest_link: bos08
-  funds: 1651618.14
+  funds: 1683874.14
   expenses: 1255906.31
   ies: ''
 - committee_type: candidate
@@ -61,7 +61,7 @@ candidate_pf:
   contest_name: Board of Supervisors D04
   contest_link: bos04
   funds: 118795.57
-  expenses: 83608.25
+  expenses: 83901.22
   ies: ''
 - committee_type: candidate
   contest_nid: '216963967'
@@ -86,11 +86,11 @@ candidate_ie:
   contest_name: Board of Education
   contest_link: usd
   funds: 0.0
-  expenses: 517701.5
+  expenses: 518076.19999999995
 - contest_nid: '214443849'
   contest_name: Board of Supervisors D10
   contest_link: bos10
-  funds: 550000.0
+  funds: 551120.0
   expenses: 701150.95
 - contest_nid: '214772786'
   contest_name: Board of Supervisors D08
@@ -116,7 +116,7 @@ candidate_ie:
   contest_name: Community College Board
   contest_link: ccb
   funds: 0.0
-  expenses: 59570.95
+  expenses: 59820.78
 - contest_nid: MCC-1
   contest_name: Community College Board and Board of Education
   contest_link: ccb-usd
@@ -137,7 +137,7 @@ measures:
   contest_name: 'I: Changes to Real Property Transfer Tax'
   contest_link: measurei
   expenses: 693989.2
-  funds: 696292.0
+  funds: 700482.0
 - contest_nid: '216779916'
   contest_name: 'G: Allowing Private Vehicles on the Great Highway in Sunset Dunes
     Park'

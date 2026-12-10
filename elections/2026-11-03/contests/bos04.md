@@ -14,7 +14,7 @@ candidates:
   committee_name: GEE FOR SUPERVISOR 2026
   candidate_name: NATALIE GEE
   funds: 7210.15
-  expenses: 7097.03
+  expenses: 7390.0
 - filer_nid: '216198377'
   filer_id: '1489126'
   committee_name: ALAN WONG FOR SUPERVISOR 2026 GENERAL

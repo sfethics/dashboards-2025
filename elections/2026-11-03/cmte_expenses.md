@@ -89,7 +89,7 @@ committees:
   cmte_fppcid: '1442994'
   cmte_nid: '201848961'
   committee_type: Primarily Formed Measure
-  total_expense: 84854.7
+  total_expense: 85354.7
 - cmte_name: Benjamin Spero
   cmte_fppcid: unknown
   cmte_nid: '204547209'
@@ -191,7 +191,7 @@ committees:
   cmte_fppcid: '1483651'
   cmte_nid: '214769397'
   committee_type: Candidate Controlled
-  total_expense: 33409.2
+  total_expense: 43702.0
 - cmte_name: MANNY YEKUTIEL FOR SUPERVISOR 2026
   cmte_fppcid: '1483804'
   cmte_nid: '214772801'
@@ -266,7 +266,7 @@ committees:
   cmte_fppcid: '1490199'
   cmte_nid: '216135683'
   committee_type: Candidate Controlled
-  total_expense: 7097.03
+  total_expense: 7390.0
 - cmte_name: ALAN WONG FOR SUPERVISOR 2026 GENERAL
   cmte_fppcid: '1489126'
   cmte_nid: '216198377'
@@ -316,7 +316,7 @@ committees:
   cmte_fppcid: '1492180'
   cmte_nid: '216871542'
   committee_type: Candidate Controlled
-  total_expense: 6579.67
+  total_expense: 6969.67
 - cmte_name: ALBERT CHOW FOR SUPERVISOR - GENERAL 2026
   cmte_fppcid: '1492163'
   cmte_nid: '216878122'
@@ -603,7 +603,7 @@ committees:
   cmte_nid: '6685673'
   committee_type: General Purpose
   total_expense: 257907.29
-- cmte_name: SERVICE EMPLOYEES INTERNATIONAL UNION LOCAL 1021 PAC
+- cmte_name: Service Employees International Union Local 1021 Issues PAC
   cmte_fppcid: '1296947'
   cmte_nid: '6685874'
   committee_type: General Purpose

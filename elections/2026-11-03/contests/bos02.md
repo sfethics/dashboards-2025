@@ -26,7 +26,7 @@ candidates:
   committee_name: NICK BERG FOR SUPERVISOR 2026
   candidate_name: NICHOLAS BERG
   funds: 6605.01
-  expenses: 6579.67
+  expenses: 6969.67
 ie_candidates:
 - candidate_name: STEPHEN SHERRILL
   filer_id: '1482285'

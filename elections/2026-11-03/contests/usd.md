@@ -19,8 +19,8 @@ candidates:
   filer_id: '1483651'
   committee_name: KIM FOR SCHOOL BOARD 2026
   candidate_name: PHIL KIM
-  funds: 39752.0
-  expenses: 33409.2
+  funds: 43702.0
+  expenses: 43702.0
 - filer_nid: '215729166'
   filer_id: '1487911'
   committee_name: LAURANCE LEE FOR BOARD OF EDUCATION 2026
@@ -84,7 +84,7 @@ ie_candidates:
       HAZELTON AND CHEUNG FOR SAN FRANCISCO BOARD OF EDUCATION 2026 - SPONSORED BY
       LABOR ORGANIZATIONS
     funds: ''
-    expenses: 24653.07
+    expenses: 24777.97
   - position: SUPPORT
     filer_nid: '6685673'
     filer_id: '1311218'
@@ -123,7 +123,7 @@ ie_candidates:
       HAZELTON AND CHEUNG FOR SAN FRANCISCO BOARD OF EDUCATION 2026 - SPONSORED BY
       LABOR ORGANIZATIONS
     funds: ''
-    expenses: 24653.06
+    expenses: 24777.96
   - position: SUPPORT
     filer_nid: '6685673'
     filer_id: '1311218'
@@ -141,7 +141,7 @@ ie_candidates:
       HAZELTON AND CHEUNG FOR SAN FRANCISCO BOARD OF EDUCATION 2026 - SPONSORED BY
       LABOR ORGANIZATIONS
     funds: ''
-    expenses: 24653.06
+    expenses: 24777.96
   - position: SUPPORT
     filer_nid: '6685673'
     filer_id: '1311218'

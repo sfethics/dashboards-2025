@@ -13,7 +13,7 @@ candidates:
   filer_id: '1481892'
   committee_name: DJ BROOKTER FOR SUPERVISOR 2026
   candidate_name: DION-JAY (DJ) BROOKTER
-  funds: 215467.11
+  funds: 232423.11
   expenses: 174768.21
 - filer_nid: '214577156'
   filer_id: '1482707'
@@ -57,6 +57,13 @@ ie_candidates:
     funds: 550000.0
     expenses: 256484.14
   - position: SUPPORT
+    filer_nid: '217269106'
+    filer_id: '1495594'
+    committee_name: FAMILIES FOR A VIBRANT SF SUPPORTING ELLINGTON FOR SUPERVISOR,
+      2026 - SPONSORED BY ABUNDANCE NETWORK
+    funds: 1120.0
+    expenses: 0.0
+  - position: SUPPORT
     filer_nid: '217610473'
     filer_id: '1454340'
     committee_name: Committee for Jobs and the Economy, Sponsored by Energy Companies
@@ -86,6 +93,8 @@ contributors:
   - 540000.0
 - - North Coast States Regional Council of Carpenters Power PAC
   - 10000.0
+- - Abundance Network
+  - 1120.0
 - - Anne Cervantes
   - 1000.0
 - - Nicholas Colina
@@ -99,8 +108,6 @@ contributors:
 - - Horace Johnson
   - 1000.0
 - - Loretta Lynch
-  - 1000.0
-- - Esther Marks
   - 1000.0
 
 ---
