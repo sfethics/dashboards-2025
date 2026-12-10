@@ -19,13 +19,13 @@ candidates:
   filer_id: '1484080'
   committee_name: GARY MC COY FOR SUPERVISOR 2026
   candidate_name: GARY MCCOY
-  funds: 389233.0
+  funds: 404941.0
   expenses: 302468.76
 - filer_nid: '214884831'
   filer_id: '1484606'
   committee_name: MICHAEL NGUYEN FOR SUPERVISOR 2026
   candidate_name: MICHAEL NGUYEN
-  funds: 270130.94
+  funds: 286678.94
   expenses: 195967.55
 - filer_nid: '215728828'
   filer_id: '1488280'

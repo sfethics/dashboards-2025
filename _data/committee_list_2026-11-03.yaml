@@ -362,9 +362,6 @@ committees:
 - cmte_name: Service Employees International Union Local 1021 Candidate PAC
   cmte_fppcid: '1296948'
   cmte_nid: '125730173'
-- cmte_name: Service Employees International Union Local 1021 PAC
-  cmte_fppcid: '1296947'
-  cmte_nid: '6685874'
 - cmte_name: SF Believes
   cmte_fppcid: '1487286'
   cmte_nid: '215606983'
@@ -397,6 +394,9 @@ committees:
 - cmte_name: San Francisco Marin Medical Society Political Action Committee
   cmte_fppcid: '881748'
   cmte_nid: '215554422'
+- cmte_name: Service Employees International Union Local 1021 Issues PAC
+  cmte_fppcid: '1296947'
+  cmte_nid: '6685874'
 - cmte_name: Teamsters Union Local No. 665 PAC
   cmte_fppcid: '1280975'
   cmte_nid: '6673543'
@@ -624,7 +624,7 @@ committees:
 - cmte_name: Union of American Physicians and Dentists Small Contributor Committee
   cmte_fppcid: '1356185'
   cmte_nid: unknown
-- cmte_name: United Democratic Club Smo
+- cmte_name: United Democratic Club Slate Mailer Organization
   cmte_fppcid: '1385852'
   cmte_nid: unknown
 - cmte_name: United Educators of San Francisco Candidate PAC

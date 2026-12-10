@@ -35,7 +35,7 @@ committees:
   filer_nid: '216747316'
   filer_id: '1490845'
   committee_name: FAIR HOUSING, YES ON I
-  funds: 696292.0
+  funds: 700482.0
   expenses: 654384.8
   ies: ''
 - position: SUPPORT
@@ -71,10 +71,10 @@ contributors:
   - 15385.0
 - - Jefferson Lee
   - 15000.0
+- - Scott Feeney
+  - 14752.5
 - - Jeffrey May
   - 12500.0
-- - Scott Feeney
-  - 10562.5
 
 ---
 

@@ -1774,6 +1774,17 @@ contributors:
       SAN FRANCISCO BUILDING AND CONSTRUCTION TRADES COUNCIL AND THE SAN FRANCISCO
       CHAMBER OF COMMERCE
     tx_amount: 4999.0
+- tx_lastname: SCOTT FEENEY
+  tx_entitycode: Individual
+  tx_cmteid: ''
+  tx_amount: 14902.5
+  transactions:
+  - cmte_fppcid: '1484606'
+    cmte_name: MICHAEL NGUYEN FOR SUPERVISOR 2026
+    tx_amount: 150.0
+  - cmte_fppcid: '1490845'
+    cmte_name: FAIR HOUSING, YES ON I
+    tx_amount: 14752.5
 - tx_lastname: RISHAV ROUT
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -1822,17 +1833,6 @@ contributors:
   - cmte_fppcid: '1489126'
     cmte_name: ALAN WONG FOR SUPERVISOR 2026 GENERAL
     tx_amount: 500.0
-- tx_lastname: SCOTT FEENEY
-  tx_entitycode: Individual
-  tx_cmteid: ''
-  tx_amount: 10712.5
-  transactions:
-  - cmte_fppcid: '1484606'
-    cmte_name: MICHAEL NGUYEN FOR SUPERVISOR 2026
-    tx_amount: 150.0
-  - cmte_fppcid: '1490845'
-    cmte_name: FAIR HOUSING, YES ON I
-    tx_amount: 10562.5
 - tx_lastname: LISA ARJES
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -2536,6 +2536,18 @@ contributors:
   - cmte_fppcid: '1488530'
     cmte_name: YES ON B, OUR CITY OUR BANK
     tx_amount: 2811.87
+- tx_lastname: ABUNDANCE NETWORK
+  tx_entitycode: Other
+  tx_cmteid: ''
+  tx_amount: 5177.0
+  transactions:
+  - cmte_fppcid: '1471154'
+    cmte_name: NO ON G, SAVE SUNSET DUNES SPONSORED BY FRIENDS OF SUNSET DUNES
+    tx_amount: 4057.0
+  - cmte_fppcid: '1495594'
+    cmte_name: FAMILIES FOR A VIBRANT SF SUPPORTING ELLINGTON FOR SUPERVISOR, 2026
+      - SPONSORED BY ABUNDANCE NETWORK
+    tx_amount: 1120.0
 - tx_lastname: MAX ELMAN
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -2862,14 +2874,6 @@ contributors:
   - cmte_fppcid: '1494600'
     cmte_name: RUTH FERGUSON FOR CITY COLLEGE BOARD 2026
     tx_amount: 500.0
-- tx_lastname: ABUNDANCE NETWORK
-  tx_entitycode: Other
-  tx_cmteid: ''
-  tx_amount: 4057.0
-  transactions:
-  - cmte_fppcid: '1471154'
-    cmte_name: NO ON G, SAVE SUNSET DUNES SPONSORED BY FRIENDS OF SUNSET DUNES
-    tx_amount: 4057.0
 - tx_lastname: HEATHER DAVIES
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -3249,34 +3253,14 @@ contributors:
   - cmte_fppcid: '1493505'
     cmte_name: TIM TUNG FOR SCHOOL BOARD 2026
     tx_amount: 250.0
-- tx_lastname: HEATHER MCCARTY
-  tx_entitycode: Individual
-  tx_cmteid: ''
-  tx_amount: 2750.0
-  transactions:
-  - cmte_fppcid: '1483651'
-    cmte_name: KIM FOR SCHOOL BOARD 2026
-    tx_amount: 500.0
-  - cmte_fppcid: '1483804'
-    cmte_name: MANNY YEKUTIEL FOR SUPERVISOR 2026
-    tx_amount: 250.0
-  - cmte_fppcid: '1484080'
-    cmte_name: GARY MC COY FOR SUPERVISOR 2026
-    tx_amount: 500.0
-  - cmte_fppcid: '1489126'
-    cmte_name: ALAN WONG FOR SUPERVISOR 2026 GENERAL
-    tx_amount: 500.0
-  - cmte_fppcid: '1493786'
-    cmte_name: MONROE LACE FOR CITY COLLEGE 2026
-    tx_amount: 500.0
-  - cmte_fppcid: '1494600'
-    cmte_name: RUTH FERGUSON FOR CITY COLLEGE BOARD 2026
-    tx_amount: 500.0
 - tx_lastname: BRUCE AGID
   tx_entitycode: Individual
   tx_cmteid: ''
-  tx_amount: 2700.0
+  tx_amount: 2800.0
   transactions:
+  - cmte_fppcid: '1483651'
+    cmte_name: KIM FOR SCHOOL BOARD 2026
+    tx_amount: 100.0
   - cmte_fppcid: '1484080'
     cmte_name: GARY MC COY FOR SUPERVISOR 2026
     tx_amount: 500.0
@@ -3304,6 +3288,29 @@ contributors:
   - cmte_fppcid: '1494389'
     cmte_name: ERWIN TAM FOR COMMUNITY COLLEGE BOARD 2026
     tx_amount: 100.0
+- tx_lastname: HEATHER MCCARTY
+  tx_entitycode: Individual
+  tx_cmteid: ''
+  tx_amount: 2750.0
+  transactions:
+  - cmte_fppcid: '1483651'
+    cmte_name: KIM FOR SCHOOL BOARD 2026
+    tx_amount: 500.0
+  - cmte_fppcid: '1483804'
+    cmte_name: MANNY YEKUTIEL FOR SUPERVISOR 2026
+    tx_amount: 250.0
+  - cmte_fppcid: '1484080'
+    cmte_name: GARY MC COY FOR SUPERVISOR 2026
+    tx_amount: 500.0
+  - cmte_fppcid: '1489126'
+    cmte_name: ALAN WONG FOR SUPERVISOR 2026 GENERAL
+    tx_amount: 500.0
+  - cmte_fppcid: '1493786'
+    cmte_name: MONROE LACE FOR CITY COLLEGE 2026
+    tx_amount: 500.0
+  - cmte_fppcid: '1494600'
+    cmte_name: RUTH FERGUSON FOR CITY COLLEGE BOARD 2026
+    tx_amount: 500.0
 - tx_lastname: CYRUS HALL
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -3321,6 +3328,30 @@ contributors:
   - cmte_fppcid: '1490845'
     cmte_name: FAIR HOUSING, YES ON I
     tx_amount: 1000.0
+- tx_lastname: JOE SANGIRARDI FOR SAN FRANCISCO DEMOCRATIC COUNTY CENTRAL COMMITTEE
+    2024 OFFICEHOLDER COMMITTEE
+  tx_entitycode: Committee
+  tx_cmteid: '1463427'
+  tx_amount: 2550.0
+  transactions:
+  - cmte_fppcid: '1482285'
+    cmte_name: STEPHEN SHERRILL FOR SUPERVISOR 2026 GENERAL
+    tx_amount: 150.0
+  - cmte_fppcid: '1483651'
+    cmte_name: KIM FOR SCHOOL BOARD 2026
+    tx_amount: 500.0
+  - cmte_fppcid: '1483804'
+    cmte_name: MANNY YEKUTIEL FOR SUPERVISOR 2026
+    tx_amount: 500.0
+  - cmte_fppcid: '1491849'
+    cmte_name: AUTUMN BROWN GARIBAY FOR BOARD OF EDUCATION 2026
+    tx_amount: 400.0
+  - cmte_fppcid: '1492919'
+    cmte_name: ELIJAH I. BALL
+    tx_amount: 500.0
+  - cmte_fppcid: '1493505'
+    cmte_name: TIM TUNG FOR SCHOOL BOARD 2026
+    tx_amount: 500.0
 - tx_lastname: ALAN PRESTON
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -3632,6 +3663,29 @@ contributors:
   - cmte_fppcid: '1495068'
     cmte_name: BUNNY FOR CITY COLLEGE BOARD 2026
     tx_amount: 100.0
+- tx_lastname: CHRIS CHANG
+  tx_entitycode: Individual
+  tx_cmteid: ''
+  tx_amount: 2300.0
+  transactions:
+  - cmte_fppcid: '1483651'
+    cmte_name: KIM FOR SCHOOL BOARD 2026
+    tx_amount: 100.0
+  - cmte_fppcid: '1484091'
+    cmte_name: THEO ELLINGTON FOR SUPERVISOR 2026
+    tx_amount: 500.0
+  - cmte_fppcid: '1487329'
+    cmte_name: MATT DORSEY FOR SUPERVISOR 2026
+    tx_amount: 500.0
+  - cmte_fppcid: '1489126'
+    cmte_name: ALAN WONG FOR SUPERVISOR 2026 GENERAL
+    tx_amount: 500.0
+  - cmte_fppcid: '1492919'
+    cmte_name: ELIJAH I. BALL
+    tx_amount: 500.0
+  - cmte_fppcid: '1493786'
+    cmte_name: MONROE LACE FOR CITY COLLEGE 2026
+    tx_amount: 200.0
 - tx_lastname: DANNY CONWAY
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -3672,26 +3726,6 @@ contributors:
   - cmte_fppcid: '1493505'
     cmte_name: TIM TUNG FOR SCHOOL BOARD 2026
     tx_amount: 500.0
-- tx_lastname: CHRIS CHANG
-  tx_entitycode: Individual
-  tx_cmteid: ''
-  tx_amount: 2200.0
-  transactions:
-  - cmte_fppcid: '1484091'
-    cmte_name: THEO ELLINGTON FOR SUPERVISOR 2026
-    tx_amount: 500.0
-  - cmte_fppcid: '1487329'
-    cmte_name: MATT DORSEY FOR SUPERVISOR 2026
-    tx_amount: 500.0
-  - cmte_fppcid: '1489126'
-    cmte_name: ALAN WONG FOR SUPERVISOR 2026 GENERAL
-    tx_amount: 500.0
-  - cmte_fppcid: '1492919'
-    cmte_name: ELIJAH I. BALL
-    tx_amount: 500.0
-  - cmte_fppcid: '1493786'
-    cmte_name: MONROE LACE FOR CITY COLLEGE 2026
-    tx_amount: 200.0
 - tx_lastname: SAM SINGER
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -3728,27 +3762,6 @@ contributors:
   - cmte_fppcid: '1471154'
     cmte_name: NO ON G, SAVE SUNSET DUNES SPONSORED BY FRIENDS OF SUNSET DUNES
     tx_amount: 2100.0
-- tx_lastname: JOE SANGIRARDI FOR SAN FRANCISCO DEMOCRATIC COUNTY CENTRAL COMMITTEE
-    2024 OFFICEHOLDER COMMITTEE
-  tx_entitycode: Committee
-  tx_cmteid: '1463427'
-  tx_amount: 2050.0
-  transactions:
-  - cmte_fppcid: '1482285'
-    cmte_name: STEPHEN SHERRILL FOR SUPERVISOR 2026 GENERAL
-    tx_amount: 150.0
-  - cmte_fppcid: '1483804'
-    cmte_name: MANNY YEKUTIEL FOR SUPERVISOR 2026
-    tx_amount: 500.0
-  - cmte_fppcid: '1491849'
-    cmte_name: AUTUMN BROWN GARIBAY FOR BOARD OF EDUCATION 2026
-    tx_amount: 400.0
-  - cmte_fppcid: '1492919'
-    cmte_name: ELIJAH I. BALL
-    tx_amount: 500.0
-  - cmte_fppcid: '1493505'
-    cmte_name: TIM TUNG FOR SCHOOL BOARD 2026
-    tx_amount: 500.0
 - tx_lastname: WILLIAM DAVIES
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -4415,6 +4428,20 @@ contributors:
   - cmte_fppcid: '1489126'
     cmte_name: ALAN WONG FOR SUPERVISOR 2026 GENERAL
     tx_amount: 100.0
+- tx_lastname: TERESA OLLE
+  tx_entitycode: Individual
+  tx_cmteid: ''
+  tx_amount: 1600.0
+  transactions:
+  - cmte_fppcid: '1471154'
+    cmte_name: NO ON G, SAVE SUNSET DUNES SPONSORED BY FRIENDS OF SUNSET DUNES
+    tx_amount: 1000.0
+  - cmte_fppcid: '1483651'
+    cmte_name: KIM FOR SCHOOL BOARD 2026
+    tx_amount: 100.0
+  - cmte_fppcid: '1483804'
+    cmte_name: MANNY YEKUTIEL FOR SUPERVISOR 2026
+    tx_amount: 500.0
 - tx_lastname: ALANA DAVID
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -5285,17 +5312,6 @@ contributors:
   - cmte_fppcid: '1487329'
     cmte_name: MATT DORSEY FOR SUPERVISOR 2026
     tx_amount: 500.0
-- tx_lastname: TERESA OLLE
-  tx_entitycode: Individual
-  tx_cmteid: ''
-  tx_amount: 1500.0
-  transactions:
-  - cmte_fppcid: '1471154'
-    cmte_name: NO ON G, SAVE SUNSET DUNES SPONSORED BY FRIENDS OF SUNSET DUNES
-    tx_amount: 1000.0
-  - cmte_fppcid: '1483804'
-    cmte_name: MANNY YEKUTIEL FOR SUPERVISOR 2026
-    tx_amount: 500.0
 - tx_lastname: THEATRICAL STAGE EMPLOYEES LOCAL 16 INTERNATIONAL ALLIANCE OF THEATRICAL
     STAGE EMPLOYEES (IATSE) PAC
   tx_entitycode: Committee
@@ -5485,6 +5501,23 @@ contributors:
   - cmte_fppcid: '1487329'
     cmte_name: MATT DORSEY FOR SUPERVISOR 2026
     tx_amount: 350.0
+- tx_lastname: AUSTIN HUNTER
+  tx_entitycode: Individual
+  tx_cmteid: ''
+  tx_amount: 1350.0
+  transactions:
+  - cmte_fppcid: '1483651'
+    cmte_name: KIM FOR SCHOOL BOARD 2026
+    tx_amount: 350.0
+  - cmte_fppcid: '1484080'
+    cmte_name: GARY MC COY FOR SUPERVISOR 2026
+    tx_amount: 500.0
+  - cmte_fppcid: '1492919'
+    cmte_name: ELIJAH I. BALL
+    tx_amount: 250.0
+  - cmte_fppcid: '1493505'
+    cmte_name: TIM TUNG FOR SCHOOL BOARD 2026
+    tx_amount: 250.0
 - tx_lastname: ELIZABETH FUNK
   tx_entitycode: Individual
   tx_cmteid: ''
@@ -5650,23 +5683,6 @@ contributors:
   - cmte_fppcid: '1488280'
     cmte_name: DARSHINI PATEL FOR SUPERVISOR 2026
     tx_amount: 750.0
-- tx_lastname: AUSTIN HUNTER
-  tx_entitycode: Individual
-  tx_cmteid: ''
-  tx_amount: 1250.0
-  transactions:
-  - cmte_fppcid: '1483651'
-    cmte_name: KIM FOR SCHOOL BOARD 2026
-    tx_amount: 250.0
-  - cmte_fppcid: '1484080'
-    cmte_name: GARY MC COY FOR SUPERVISOR 2026
-    tx_amount: 500.0
-  - cmte_fppcid: '1492919'
-    cmte_name: ELIJAH I. BALL
-    tx_amount: 250.0
-  - cmte_fppcid: '1493505'
-    cmte_name: TIM TUNG FOR SCHOOL BOARD 2026
-    tx_amount: 250.0
 - tx_lastname: BETTY LOUIE
   tx_entitycode: Individual
   tx_cmteid: ''
